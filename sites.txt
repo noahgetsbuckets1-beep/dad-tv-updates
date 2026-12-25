@@ -1,5 +1,6 @@
 # One site per line: Name | URL
-Roxie Streams | https://roxiestreams.su
-Movies & TV | https://hydrahd.app/
-Sports 4 U | https://sports4u.st/
 Watch The Odyssey Here | https://hydrahd.app/movie/202607-watch-the-odyssey-2026-online
+Movies & TV | https://hydrahd.app/
+Roxie Streams | https://roxiestreams.su
+Sports 4 U | https://sports4u.st/
+
