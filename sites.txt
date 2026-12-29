@@ -4,4 +4,4 @@ Harry Potter Series Episode 2 | https://hydrahd.app/watchseries/harry-potter-onl
 Movies & TV | https://hydrahd.app/
 Roxie Streams | https://roxiestreams.su
 Sports 4 U | https://sports4u.st/
-MSNBC | <iframe src="https://dlstreams.pk/stream/stream-327.php" width="100%" height="100%" style="border:0;" allowfullscreen></iframe>
+MSNBC | gecko:https://dlstreams.pk/stream/stream-327.php
